@@ -1,0 +1,1 @@
+{"config": {"step": {"user": {"title": "Housekeeping", "description": "Set up Housekeeping? It adds a panel to the sidebar."}}, "abort": {"single_instance_allowed": "Already configured."}}}

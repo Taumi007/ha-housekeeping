@@ -1,0 +1,15 @@
+{
+  "domain": "housekeeping",
+  "name": "Housekeeping",
+  "after_dependencies": ["recorder"],
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["http", "frontend", "panel_custom", "websocket_api"],
+  "documentation": "https://github.com/Taumi007/ha-housekeeping",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Taumi007/ha-housekeeping/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
